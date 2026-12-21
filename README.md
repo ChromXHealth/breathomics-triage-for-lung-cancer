@@ -6,6 +6,10 @@ Analysis source code associated with the Cell manuscript *Pre-imaging
 stratification for lung cancer detection based on breath exhalate*, including
 the figure code embedded in the analysis workflows.
 
+> **Publication status:** The manuscript has been accepted by *Cell*
+> (manuscript ID: CELL-D-26-03180R3). The article DOI and final citation will
+> be added when they become available.
+
 This repository is shared for research transparency and as a reference for
 other researchers studying the analysis. It is not intended to be a turnkey or
 general-purpose software package. External contributions are not currently
